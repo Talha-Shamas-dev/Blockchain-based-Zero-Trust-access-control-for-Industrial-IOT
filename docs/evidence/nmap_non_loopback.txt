@@ -1,0 +1,11 @@
+# Nmap 7.94SVN scan initiated Sat Dec 26 08:29:29 2026 as: nmap -Pn -sT -p 5020,5021,5030,8080 -oN docs/evidence/nmap_non_loopback.txt 192.0.2.2
+Nmap scan report for 192.0.2.2
+Host is up (0.000035s latency).
+
+PORT     STATE  SERVICE
+5020/tcp closed zenginkyo-1
+5021/tcp closed zenginkyo-2
+5030/tcp closed surfpass
+8080/tcp closed http-proxy
+
+# Nmap done at Sat Dec 26 08:29:29 2026 -- 1 IP address (1 host up) scanned in 0.02 seconds

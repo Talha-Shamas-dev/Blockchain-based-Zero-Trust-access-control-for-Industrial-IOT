@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="830" viewBox="0 0 1200 830"><defs><marker id="a-374151" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="a-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a-059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="a-6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="a-e5e7eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e5e7eb"/></marker></defs><rect width="1200" height="830" fill="#ffffff"/><text x="600" y="36" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#111827">Control room: page layout (wireframe, not a screenshot)</text>
+<text x="600" y="60" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#4b5563">Matches ui/static/index.html. Numbers are example values from one verification run (48 requests).</text>
+<rect x="30" y="78" width="1140" height="56" rx="10" fill="#111827" stroke="#111827" stroke-width="1.5"/>
+<text x="52" y="112" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#ffffff">ZTAC Control Room</text>
+<text x="1150" y="112" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#e5e7eb">Read-only  |  127.0.0.1 only  |  Phase 1  |  data current</text>
+<rect x="30" y="152" width="180" height="88" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="44" y="178" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">Total requests</text>
+<text x="44" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#111827">48</text>
+<rect x="222" y="152" width="180" height="88" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="236" y="178" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">Allowed</text>
+<text x="236" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#059669">41</text>
+<rect x="414" y="152" width="180" height="88" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="428" y="178" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">Denied</text>
+<text x="428" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#dc2626">7</text>
+<rect x="606" y="152" width="180" height="88" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="620" y="178" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">Active gateways (30 s)</text>
+<text x="620" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#111827">--</text>
+<rect x="798" y="152" width="180" height="88" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="812" y="178" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">Device plc-1</text>
+<text x="812" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#059669">online</text>
+<rect x="990" y="152" width="180" height="88" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="1004" y="178" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">Live feed</text>
+<text x="1004" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#059669">live</text>
+<rect x="30" y="258" width="370" height="186" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="46" y="284" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">Decisions by reason</text>
+<text x="46" y="312" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111827">ok</text>
+<text x="384" y="312" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">41</text>
+<text x="46" y="340" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111827">replay</text>
+<text x="384" y="340" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">3</text>
+<text x="46" y="368" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111827">out_of_limit</text>
+<text x="384" y="368" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">2</text>
+<text x="46" y="396" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111827">forged</text>
+<text x="384" y="396" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">2</text>
+<rect x="415" y="258" width="370" height="186" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="431" y="284" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">Gateways (verified identity)</text>
+<text x="431" y="312" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111827">gw1</text>
+<text x="769" y="312" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">21 requests</text>
+<text x="431" y="340" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111827">gw2</text>
+<text x="769" y="340" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">14 requests</text>
+<text x="431" y="368" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111827">gw3</text>
+<text x="769" y="368" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">11 requests</text>
+<rect x="800" y="258" width="370" height="186" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="816" y="284" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">Claimed identities (unverified)</text>
+<text x="816" y="312" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111827">gw1</text>
+<text x="1154" y="312" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">1 request</text>
+<text x="816" y="340" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="13" font-weight="400" text-anchor="start" fill="#111827">gw3</text>
+<text x="1154" y="340" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">1 request</text>
+<rect x="30" y="462" width="1140" height="330" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="46" y="490" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">Live requests, newest first (example rows from a verification run)</text>
+<text x="46" y="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#4b5563">Time (UTC)</text>
+<text x="250" y="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#4b5563">Gateway</text>
+<text x="335" y="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#4b5563">Identity</text>
+<text x="490" y="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#4b5563">Device</text>
+<text x="575" y="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#4b5563">Op</text>
+<text x="640" y="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#4b5563">Address</text>
+<text x="725" y="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#4b5563">Value</text>
+<text x="800" y="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#4b5563">Decision</text>
+<text x="895" y="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#4b5563">Reason</text>
+<text x="1020" y="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#4b5563">Nonce ref</text>
+<text x="46" y="548" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">2026-12-26T08:20:28Z</text>
+<text x="250" y="548" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">gw1</text>
+<text x="335" y="548" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#059669">verified</text>
+<text x="490" y="548" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">plc-1</text>
+<text x="575" y="548" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">write</text>
+<text x="640" y="548" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">0</text>
+<text x="725" y="548" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">9</text>
+<text x="800" y="548" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#059669">allow</text>
+<text x="895" y="548" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">ok</text>
+<text x="1020" y="548" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">5cd5f3ee</text>
+<rect x="40" y="570" width="1120" height="30" rx="4" fill="#fee2e2" stroke="#fee2e2" stroke-width="1"/>
+<text x="46" y="588" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">2026-12-26T08:20:28Z</text>
+<text x="250" y="588" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">gw1</text>
+<text x="335" y="588" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#dc2626">CLAIMED</text>
+<text x="490" y="588" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">plc-1</text>
+<text x="575" y="588" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">write</text>
+<text x="640" y="588" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">0</text>
+<text x="725" y="588" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">3</text>
+<text x="800" y="588" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#dc2626">deny</text>
+<text x="895" y="588" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#dc2626">forged</text>
+<text x="1020" y="588" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">8d57be79</text>
+<text x="46" y="628" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">2026-12-26T08:20:28Z</text>
+<text x="250" y="628" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">gw2</text>
+<text x="335" y="628" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#059669">verified</text>
+<text x="490" y="628" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">plc-1</text>
+<text x="575" y="628" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">write</text>
+<text x="640" y="628" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">0</text>
+<text x="725" y="628" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">1</text>
+<text x="800" y="628" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#059669">allow</text>
+<text x="895" y="628" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">ok</text>
+<text x="1020" y="628" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">50f446f0</text>
+<text x="46" y="668" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">2026-12-26T08:20:27Z</text>
+<text x="250" y="668" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">gw1</text>
+<text x="335" y="668" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#059669">verified</text>
+<text x="490" y="668" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">plc-1</text>
+<text x="575" y="668" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">write</text>
+<text x="640" y="668" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">0</text>
+<text x="725" y="668" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">6</text>
+<text x="800" y="668" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#059669">allow</text>
+<text x="895" y="668" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">ok</text>
+<text x="1020" y="668" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">f374aee2</text>
+<text x="46" y="708" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">2026-12-26T08:20:27Z</text>
+<text x="250" y="708" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">gw1</text>
+<text x="335" y="708" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#059669">verified</text>
+<text x="490" y="708" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">plc-1</text>
+<text x="575" y="708" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">write</text>
+<text x="640" y="708" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">0</text>
+<text x="725" y="708" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">7</text>
+<text x="800" y="708" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#059669">allow</text>
+<text x="895" y="708" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">ok</text>
+<text x="1020" y="708" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="400" text-anchor="start" fill="#111827">c5ee8018</text>
+<text x="600" y="812" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#4b5563">Wireframe drawn from the page structure in ui/static/index.html. For slides, take a real screenshot.</text>
+</svg>

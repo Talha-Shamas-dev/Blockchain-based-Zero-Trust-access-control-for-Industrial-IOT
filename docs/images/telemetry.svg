@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="430" viewBox="0 0 1300 430"><defs><marker id="a-374151" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="a-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a-059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="a-6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="a-e5e7eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e5e7eb"/></marker></defs><rect width="1300" height="430" fill="#ffffff"/><text x="650" y="38" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#111827">Control room data path (read-only)</text>
+<text x="650" y="62" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#4b5563">Every number on the page comes from the verifier log. The page never sends a command.</text>
+<rect x="30" y="96" width="180" height="140" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="120" y="124" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#111827">verifier.jsonl</text>
+<text x="120" y="148" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">one line per decision</text>
+<text x="120" y="168" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">holds raw nonce and gw_id</text>
+<line x1="210" y1="166" x2="240" y2="166" stroke="#374151" stroke-width="2" marker-end="url(#a-374151)"/>
+<rect x="240" y="96" width="180" height="140" rx="10" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="330" y="124" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#111827">Tailer</text>
+<text x="330" y="148" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">byte offset kept</text>
+<text x="330" y="168" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">partial last line held</text>
+<text x="330" y="188" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">restarts if file shrinks</text>
+<line x1="420" y1="166" x2="450" y2="166" stroke="#374151" stroke-width="2" marker-end="url(#a-374151)"/>
+<rect x="450" y="96" width="180" height="140" rx="10" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="540" y="124" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#111827">normalize()</text>
+<text x="540" y="148" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">drops the MAC</text>
+<text x="540" y="168" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">nonce becomes 8-char hash</text>
+<text x="540" y="188" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">types and ranges checked</text>
+<line x1="630" y1="166" x2="660" y2="166" stroke="#374151" stroke-width="2" marker-end="url(#a-374151)"/>
+<rect x="660" y="96" width="180" height="140" rx="10" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="750" y="124" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#111827">Aggregator</text>
+<text x="750" y="148" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">totals and reasons</text>
+<text x="750" y="168" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">verified vs claimed, bounded</text>
+<text x="750" y="188" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">last 500 events kept</text>
+<line x1="840" y1="166" x2="870" y2="166" stroke="#374151" stroke-width="2" marker-end="url(#a-374151)"/>
+<rect x="870" y="96" width="180" height="140" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="960" y="124" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#111827">HTTP API</text>
+<text x="960" y="148" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">GET /api/summary</text>
+<text x="960" y="168" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">GET /api/events?limit=N</text>
+<text x="960" y="188" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">rate limit 20 requests/s</text>
+<line x1="1050" y1="166" x2="1080" y2="166" stroke="#374151" stroke-width="2" marker-end="url(#a-374151)"/>
+<rect x="1080" y="96" width="180" height="140" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="1170" y="124" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#111827">Browser page</text>
+<text x="1170" y="148" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">textContent only</text>
+<text x="1170" y="168" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">summary polled every 2 s</text>
+<text x="1170" y="188" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">live feed via EventSource</text>
+<rect x="660" y="276" width="180" height="80" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="750" y="302" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#111827">SSE /api/stream</text>
+<text x="750" y="320" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">max 5 clients</text>
+<text x="750" y="338" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">256-slot queue each</text>
+<line x1="750" y1="236" x2="750" y2="276" stroke="#374151" stroke-width="2" marker-end="url(#a-374151)"/>
+<text x="758" y="262" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#4b5563">new events</text>
+<rect x="450" y="276" width="180" height="80" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="540" y="302" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#111827">Device probe</text>
+<text x="540" y="320" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">TCP connect to PLC port</text>
+<text x="540" y="338" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">every 2 s, sends no bytes</text>
+<path d="M 540 276 L 540 256 L 690 256 L 690 236" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#a-6b7280)"/>
+<path d="M 840 316 L 1170 316 L 1170 236" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#a-2563eb)"/>
+<text x="905" y="336" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#2563eb">live feed (text only)</text>
+<text x="650" y="392" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#4b5563">Read-only: nothing on this page writes to the verifier, the guard or the PLC.</text>
+<text x="650" y="412" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#4b5563">MAC, keys and raw nonces never leave the server.</text>
+</svg>

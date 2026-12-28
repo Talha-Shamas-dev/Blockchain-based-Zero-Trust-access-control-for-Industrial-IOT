@@ -1,0 +1,103 @@
+# Nmap 7.94SVN scan initiated Sat Dec 26 08:26:58 2026 as: nmap -Pn -sT -sV -p 5020,5021,5030,8080 -oN docs/evidence/nmap_loopback.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00070s latency).
+
+PORT     STATE SERVICE      VERSION
+5020/tcp open  zenginkyo-1?
+5021/tcp open  zenginkyo-2?
+5030/tcp open  surfpass?
+8080/tcp open  http-proxy
+4 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5020-TCP:V=7.94SVN%I=7%D=12/26%Time=6B2F7A69%P=x86_64-pc-linux-gnu%
+SF:r(LDAPSearchReq,9,"0\x84\0\0\0\x03\x02\x81\x01");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5021-TCP:V=7.94SVN%I=7%D=12/26%Time=6B2F7A5C%P=x86_64-pc-linux-gnu%
+SF:r(GenericLines,5C,"{\"decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_
+SF:request\"}\n{\"decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_request
+SF:\"}\n")%r(GetRequest,5C,"{\"decision\":\x20\"deny\",\x20\"reason\":\x20
+SF:\"bad_request\"}\n{\"decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_r
+SF:equest\"}\n")%r(HTTPOptions,5C,"{\"decision\":\x20\"deny\",\x20\"reason
+SF:\":\x20\"bad_request\"}\n{\"decision\":\x20\"deny\",\x20\"reason\":\x20
+SF:\"bad_request\"}\n")%r(RTSPRequest,5C,"{\"decision\":\x20\"deny\",\x20\
+SF:"reason\":\x20\"bad_request\"}\n{\"decision\":\x20\"deny\",\x20\"reason
+SF:\":\x20\"bad_request\"}\n")%r(Help,2E,"{\"decision\":\x20\"deny\",\x20\
+SF:"reason\":\x20\"bad_request\"}\n")%r(SSLSessionReq,2E,"{\"decision\":\x
+SF:20\"deny\",\x20\"reason\":\x20\"bad_request\"}\n")%r(TerminalServerCook
+SF:ie,2E,"{\"decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_request\"}\n
+SF:")%r(TLSSessionReq,2E,"{\"decision\":\x20\"deny\",\x20\"reason\":\x20\"
+SF:bad_request\"}\n")%r(Kerberos,2E,"{\"decision\":\x20\"deny\",\x20\"reas
+SF:on\":\x20\"bad_request\"}\n")%r(FourOhFourRequest,5C,"{\"decision\":\x2
+SF:0\"deny\",\x20\"reason\":\x20\"bad_request\"}\n{\"decision\":\x20\"deny
+SF:\",\x20\"reason\":\x20\"bad_request\"}\n")%r(LPDString,2E,"{\"decision\
+SF:":\x20\"deny\",\x20\"reason\":\x20\"bad_request\"}\n")%r(LDAPSearchReq,
+SF:5C,"{\"decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_request\"}\n{\"
+SF:decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_request\"}\n")%r(SIPOp
+SF:tions,1FA,"{\"decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_request\
+SF:"}\n{\"decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_request\"}\n{\"
+SF:decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_request\"}\n{\"decisio
+SF:n\":\x20\"deny\",\x20\"reason\":\x20\"bad_request\"}\n{\"decision\":\x2
+SF:0\"deny\",\x20\"reason\":\x20\"bad_request\"}\n{\"decision\":\x20\"deny
+SF:\",\x20\"reason\":\x20\"bad_request\"}\n{\"decision\":\x20\"deny\",\x20
+SF:\"reason\":\x20\"bad_request\"}\n{\"decision\":\x20\"deny\",\x20\"reaso
+SF:n\":\x20\"bad_request\"}\n{\"decision\":\x20\"deny\",\x20\"reason\":\x2
+SF:0\"bad_request\"}\n{\"decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_
+SF:request\"}\n{\"decision\":\x20\"deny\",\x20\"reason\":\x20\"bad_request
+SF:\"}\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5030-TCP:V=7.94SVN%I=7%D=12/26%Time=6B2F7A57%P=x86_64-pc-linux-gnu%
+SF:r(GenericLines,27,"{\"ok\":\x20false,\x20\"reason\":\x20\"bad_request\"
+SF:}\n")%r(GetRequest,27,"{\"ok\":\x20false,\x20\"reason\":\x20\"bad_reque
+SF:st\"}\n")%r(HTTPOptions,27,"{\"ok\":\x20false,\x20\"reason\":\x20\"bad_
+SF:request\"}\n")%r(RTSPRequest,27,"{\"ok\":\x20false,\x20\"reason\":\x20\
+SF:"bad_request\"}\n")%r(Help,27,"{\"ok\":\x20false,\x20\"reason\":\x20\"b
+SF:ad_request\"}\n")%r(SSLSessionReq,27,"{\"ok\":\x20false,\x20\"reason\":
+SF:\x20\"bad_request\"}\n")%r(TerminalServerCookie,27,"{\"ok\":\x20false,\
+SF:x20\"reason\":\x20\"bad_request\"}\n")%r(TLSSessionReq,27,"{\"ok\":\x20
+SF:false,\x20\"reason\":\x20\"bad_request\"}\n")%r(Kerberos,27,"{\"ok\":\x
+SF:20false,\x20\"reason\":\x20\"bad_request\"}\n")%r(FourOhFourRequest,27,
+SF:"{\"ok\":\x20false,\x20\"reason\":\x20\"bad_request\"}\n")%r(LPDString,
+SF:27,"{\"ok\":\x20false,\x20\"reason\":\x20\"bad_request\"}\n")%r(LDAPSea
+SF:rchReq,27,"{\"ok\":\x20false,\x20\"reason\":\x20\"bad_request\"}\n")%r(
+SF:SIPOptions,27,"{\"ok\":\x20false,\x20\"reason\":\x20\"bad_request\"}\n"
+SF:);
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8080-TCP:V=7.94SVN%I=7%D=12/26%Time=6B2F7A58%P=x86_64-pc-linux-gnu%
+SF:r(GetRequest,CCE,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20\r\nDate:\x20Sat
+SF:,\x2026\x20Dec\x202026\x2008:27:04\x20GMT\r\nContent-Type:\x20text/html
+SF:;\x20charset=utf-8\r\nContent-Length:\x202854\r\nContent-Security-Polic
+SF:y:\x20default-src\x20'self';\x20script-src\x20'self';\x20style-src\x20'
+SF:self';\x20img-src\x20'self'\x20data:;\x20connect-src\x20'self';\x20fram
+SF:e-ancestors\x20'none';\x20base-uri\x20'none';\x20form-action\x20'none'\
+SF:r\nX-Content-Type-Options:\x20nosniff\r\nX-Frame-Options:\x20DENY\r\nRe
+SF:ferrer-Policy:\x20no-referrer\r\nCache-Control:\x20no-store\r\n\r\n<!do
+SF:ctype\x20html>\n<html\x20lang=\"en\">\n<head>\n<meta\x20charset=\"utf-8
+SF:\">\n<meta\x20name=\"viewport\"\x20content=\"width=device-width,\x20ini
+SF:tial-scale=1\">\n<title>ZTAC\x20Control\x20Room\x20\(read-only\)</title
+SF:>\n<link\x20rel=\"stylesheet\"\x20href=\"/static/app\.css\">\n<script\x
+SF:20src=\"/static/app\.js\"\x20defer></script>\n</head>\n<body>\n<header>
+SF:\n\x20\x20<h1>ZTAC\x20Control\x20Room</h1>\n\x20\x20<p\x20class=\"mode\
+SF:">Read-only\x20\xc2\xb7\x20127\.0\.0\.1\x20only\x20\xc2\xb7\x20Phase\x2
+SF:01\x20\xc2\xb7\x20<span\x20id=\"api\">starting</span></p>\n</header>\n<
+SF:main>\n\x20\x20<section\x20class=\"kpis\"\x20aria-label=\"Key\x20fi")%r
+SF:(HTTPOptions,1E8,"HTTP/1\.0\x20405\x20Method\x20Not\x20Allowed\r\nServe
+SF:r:\x20\r\nDate:\x20Sat,\x2026\x20Dec\x202026\x2008:27:04\x20GMT\r\nCont
+SF:ent-Type:\x20application/json;\x20charset=utf-8\r\nContent-Length:\x203
+SF:1\r\nContent-Security-Policy:\x20default-src\x20'self';\x20script-src\x
+SF:20'self';\x20style-src\x20'self';\x20img-src\x20'self'\x20data:;\x20con
+SF:nect-src\x20'self';\x20frame-ancestors\x20'none';\x20base-uri\x20'none'
+SF:;\x20form-action\x20'none'\r\nX-Content-Type-Options:\x20nosniff\r\nX-F
+SF:rame-Options:\x20DENY\r\nReferrer-Policy:\x20no-referrer\r\nCache-Contr
+SF:ol:\x20no-store\r\nAllow:\x20GET\r\n\r\n{\"error\":\x20\"method\x20not\
+SF:x20allowed\"}")%r(FourOhFourRequest,1CA,"HTTP/1\.0\x20404\x20Not\x20Fou
+SF:nd\r\nServer:\x20\r\nDate:\x20Sat,\x2026\x20Dec\x202026\x2008:27:04\x20
+SF:GMT\r\nContent-Type:\x20application/json;\x20charset=utf-8\r\nContent-L
+SF:ength:\x2022\r\nContent-Security-Policy:\x20default-src\x20'self';\x20s
+SF:cript-src\x20'self';\x20style-src\x20'self';\x20img-src\x20'self'\x20da
+SF:ta:;\x20connect-src\x20'self';\x20frame-ancestors\x20'none';\x20base-ur
+SF:i\x20'none';\x20form-action\x20'none'\r\nX-Content-Type-Options:\x20nos
+SF:niff\r\nX-Frame-Options:\x20DENY\r\nReferrer-Policy:\x20no-referrer\r\n
+SF:Cache-Control:\x20no-store\r\n\r\n{\"error\":\x20\"not\x20found\"}");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec 26 08:29:29 2026 -- 1 IP address (1 host up) scanned in 151.30 seconds

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="1050" viewBox="0 0 1050 1050"><defs><marker id="a-374151" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="a-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a-059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="a-6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="a-e5e7eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e5e7eb"/></marker></defs><rect width="1050" height="1050" fill="#ffffff"/><text x="525" y="38" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#111827">Write path: every check and its reason code</text>
+<text x="525" y="62" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#4b5563">verifier_core.verify() runs first; the guard repeats the checks on the forwarded write</text>
+<rect x="120" y="84" width="560" height="44" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="400" y="111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">Gateway sends one JSON line: gw_id, nonce, ts, unit, fc, addr, value, mac</text>
+<text x="120" y="152" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#059669">VERIFIER  (src/verifier/verifier_core.py)</text>
+<rect x="120" y="164" width="500" height="46" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="370" y="192" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">Schema: field types, unit 1 to 247, fc 6, addr and value ranges</text>
+<line x1="620" y1="187" x2="660" y2="187" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a-dc2626)"/>
+<rect x="660" y="172" width="360" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="675" y="192" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" text-anchor="start" fill="#dc2626">deny: bad_request</text>
+<line x1="370" y1="210" x2="370" y2="222" stroke="#059669" stroke-width="2" marker-end="url(#a-059669)"/>
+<rect x="120" y="222" width="500" height="46" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="370" y="250" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">Known gateway: gw_id is provisioned</text>
+<line x1="620" y1="245" x2="660" y2="245" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a-dc2626)"/>
+<rect x="660" y="230" width="360" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="675" y="250" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" text-anchor="start" fill="#dc2626">deny: unknown_gateway</text>
+<line x1="370" y1="268" x2="370" y2="280" stroke="#059669" stroke-width="2" marker-end="url(#a-059669)"/>
+<rect x="120" y="280" width="500" height="46" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="370" y="308" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">MAC: HMAC-SHA256 with the gateway key, constant-time compare</text>
+<line x1="620" y1="303" x2="660" y2="303" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a-dc2626)"/>
+<rect x="660" y="288" width="360" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="675" y="308" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" text-anchor="start" fill="#dc2626">deny: forged</text>
+<line x1="370" y1="326" x2="370" y2="338" stroke="#059669" stroke-width="2" marker-end="url(#a-059669)"/>
+<rect x="120" y="338" width="500" height="46" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="370" y="366" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">Freshness: not older than 60 s, not more than 5 s ahead</text>
+<line x1="620" y1="361" x2="660" y2="361" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a-dc2626)"/>
+<rect x="660" y="346" width="360" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="675" y="366" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" text-anchor="start" fill="#dc2626">deny: expired, future_ts</text>
+<line x1="370" y1="384" x2="370" y2="396" stroke="#059669" stroke-width="2" marker-end="url(#a-059669)"/>
+<rect x="120" y="396" width="500" height="46" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="370" y="424" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">Restart rule: ts later than process start + 5 s</text>
+<line x1="620" y1="419" x2="660" y2="419" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a-dc2626)"/>
+<rect x="660" y="404" width="360" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="675" y="424" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" text-anchor="start" fill="#dc2626">deny: pre_start</text>
+<line x1="370" y1="442" x2="370" y2="454" stroke="#059669" stroke-width="2" marker-end="url(#a-059669)"/>
+<rect x="120" y="454" width="500" height="46" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="370" y="482" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">Replay: (gw_id, nonce) not seen before</text>
+<line x1="620" y1="477" x2="660" y2="477" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a-dc2626)"/>
+<rect x="660" y="462" width="360" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="675" y="482" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" text-anchor="start" fill="#dc2626">deny: replay</text>
+<line x1="370" y1="500" x2="370" y2="512" stroke="#059669" stroke-width="2" marker-end="url(#a-059669)"/>
+<rect x="120" y="512" width="500" height="46" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="370" y="540" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">Limits: register writable, value inside its range</text>
+<line x1="620" y1="535" x2="660" y2="535" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a-dc2626)"/>
+<rect x="660" y="520" width="360" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="675" y="540" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" text-anchor="start" fill="#dc2626">deny: not_writable, out_of_limit</text>
+<line x1="370" y1="558" x2="370" y2="574" stroke="#2563eb" stroke-width="2" marker-end="url(#a-2563eb)"/>
+<rect x="120" y="574" width="500" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="370" y="602" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">ALLOW: forward to the guard (HMAC with eq key, fresh nonce)</text>
+<text x="390" y="646" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#7c3aed">GUARD  (src/equipment/guard.py) decides again; it does not trust the verifier</text>
+<line x1="370" y1="620" x2="370" y2="656" stroke="#7c3aed" stroke-width="2" marker-end="url(#a-7c3aed)"/>
+<rect x="120" y="656" width="500" height="46" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="370" y="684" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">HMAC with the verifier-equipment key (separate from gateway keys)</text>
+<line x1="620" y1="679" x2="660" y2="679" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a-dc2626)"/>
+<rect x="660" y="664" width="360" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="675" y="684" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" text-anchor="start" fill="#dc2626">deny: forged</text>
+<line x1="370" y1="702" x2="370" y2="714" stroke="#7c3aed" stroke-width="2" marker-end="url(#a-7c3aed)"/>
+<rect x="120" y="714" width="500" height="46" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="370" y="742" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">Freshness, restart rule and replay, with its own nonce cache</text>
+<line x1="620" y1="737" x2="660" y2="737" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a-dc2626)"/>
+<rect x="660" y="722" width="360" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="675" y="742" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" text-anchor="start" fill="#dc2626">deny: expired, future_ts, pre_start, replay</text>
+<line x1="370" y1="760" x2="370" y2="772" stroke="#7c3aed" stroke-width="2" marker-end="url(#a-7c3aed)"/>
+<rect x="120" y="772" width="500" height="46" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="370" y="800" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">Register map and limits enforced a second time</text>
+<line x1="620" y1="795" x2="660" y2="795" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a-dc2626)"/>
+<rect x="660" y="780" width="360" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="675" y="800" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" text-anchor="start" fill="#dc2626">deny: not_writable, out_of_limit</text>
+<line x1="370" y1="818" x2="370" y2="834" stroke="#7c3aed" stroke-width="2" marker-end="url(#a-7c3aed)"/>
+<rect x="120" y="834" width="500" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="370" y="862" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">ALLOW: Modbus FC6 write to the PLC emulator (loopback only)</text>
+<line x1="370" y1="880" x2="370" y2="896" stroke="#2563eb" stroke-width="2" marker-end="url(#a-2563eb)"/>
+<rect x="120" y="896" width="500" height="46" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text x="370" y="924" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">Reply to the gateway: {decision, reason}. Both logs record the decision.</text>
+<text x="120" y="968" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">Forwarding failures become denials: equipment_unreachable, unknown_outcome, equipment_busy,</text>
+<text x="120" y="988" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">equipment_error, or equipment_refused:&lt;guard reason&gt;.</text>
+<text x="120" y="1012" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">Before the checks: too_large (line over 4096 bytes), rate_limited (per source 50/s, burst 100;</text>
+<text x="120" y="1030" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">global 200/s, burst 400) and connection caps (32 in total, 8 per source).</text>
+</svg>

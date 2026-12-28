@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620"><defs><marker id="a-374151" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="a-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a-059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a-7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="a-6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="a-e5e7eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e5e7eb"/></marker></defs><rect width="1200" height="620" fill="#ffffff"/><text x="600" y="36" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#111827">Status map: what is verified, what is recorded, what is next</text>
+<text x="600" y="60" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#4b5563">Each card names its evidence. Nothing is marked VERIFIED unless it was re-run in this snapshot.</text>
+<rect x="40" y="84" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="56" y="110" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">P1: control room and lab</text>
+<text x="56" y="130" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">74 tests, 15 end-to-end checks, nmap and tcpdump evidence</text>
+<rect x="460" y="100" width="104" height="26" rx="13" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="512" y="118" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">VERIFIED</text>
+<rect x="40" y="160" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="56" y="186" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">S1 steps 1-5: code and tests</text>
+<text x="56" y="206" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">replay restart, allowlist, forwarding, limits, PLC guard</text>
+<rect x="460" y="176" width="104" height="26" rx="13" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="512" y="194" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">VERIFIED</text>
+<rect x="40" y="236" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="56" y="262" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">Sprint 2.1: tank model</text>
+<text x="56" y="282" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">13 unit tests; fill to 100 % in 11.00 s, drain in 100.10 s</text>
+<rect x="460" y="252" width="104" height="26" rx="13" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="512" y="270" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">VERIFIED</text>
+<rect x="40" y="312" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="56" y="338" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">S1 Containernet system run (13 checks)</text>
+<text x="56" y="358" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">topology v2.8, needs Docker and Containernet to re-run</text>
+<rect x="460" y="328" width="104" height="26" rx="13" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="512" y="346" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">RECORDED</text>
+<rect x="40" y="388" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="56" y="414" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">Gateway core</text>
+<text x="56" y="434" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">gateway_core.py and 15 self-tests, not in this snapshot</text>
+<rect x="460" y="404" width="104" height="26" rx="13" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="512" y="422" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">RECORDED</text>
+<rect x="40" y="464" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="56" y="490" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">ML intrusion detection</text>
+<text x="56" y="510" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">WUSTL and Edge-IIoTset results, not in this snapshot</text>
+<rect x="460" y="480" width="104" height="26" rx="13" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="512" y="498" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">RECORDED</text>
+<rect x="620" y="84" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="636" y="110" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">P2: users, login, requests</text>
+<text x="636" y="130" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">RBAC, requests through the gateway, ZAP baseline</text>
+<rect x="1040" y="100" width="104" height="26" rx="13" fill="#6b7280" stroke="#6b7280" stroke-width="1.5"/>
+<text x="1092" y="118" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">PLANNED</text>
+<rect x="620" y="160" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="636" y="186" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">P3: TLS and hardening</text>
+<text x="636" y="206" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">mTLS, hash-chained audit, containers, SBOM, key rotation</text>
+<rect x="1040" y="176" width="104" height="26" rx="13" fill="#6b7280" stroke="#6b7280" stroke-width="1.5"/>
+<text x="1092" y="194" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">PLANNED</text>
+<rect x="620" y="236" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="636" y="262" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">S1 steps 6, 8, 9, 10</text>
+<text x="636" y="282" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">ARP poisoning, TLS decision, audit tamper, key rotation</text>
+<rect x="1040" y="252" width="104" height="26" rx="13" fill="#6b7280" stroke="#6b7280" stroke-width="1.5"/>
+<text x="1092" y="270" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">PLANNED</text>
+<rect x="620" y="312" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="636" y="338" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">Ledger integration</text>
+<text x="636" y="358" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">Besu QBFT with 4 validators, 3 contracts, web3.py</text>
+<rect x="1040" y="328" width="104" height="26" rx="13" fill="#6b7280" stroke="#6b7280" stroke-width="1.5"/>
+<text x="1092" y="346" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">PLANNED</text>
+<rect x="620" y="388" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="636" y="414" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">Sprint 2.2: OpenPLC</text>
+<text x="636" y="434" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">image pull blocked, cause not diagnosed</text>
+<rect x="1040" y="404" width="104" height="26" rx="13" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="1092" y="422" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">BLOCKED</text>
+<rect x="620" y="464" width="540" height="60" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="636" y="490" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#111827">P4: pilot and shadow-mode ML</text>
+<text x="636" y="510" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#4b5563">pilot site acceptance; detection metrics on held-out data</text>
+<rect x="1040" y="480" width="104" height="26" rx="13" fill="#6b7280" stroke="#6b7280" stroke-width="1.5"/>
+<text x="1092" y="498" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">PLANNED</text>
+<text x="600" y="580" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#4b5563">VERIFIED: re-run in this snapshot.   RECORDED: from the development record, needs a re-run.   PLANNED: not started.   BLOCKED: waiting on a fix.</text>
+</svg>

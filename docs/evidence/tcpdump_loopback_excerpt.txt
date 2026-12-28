@@ -1,0 +1,5 @@
+!..xU...{"gw_id": "gw3", "nonce": "b071c98f9c1a0b11", "ts": 1798273331.0972464, "unit": 1, "fc": 6, "addr": 0, "value": 0, "mac": "<redacted>"}
+..\@....{"gw_id": "gw2", "nonce": "dd6856987d88c309", "ts": 1798273331.297468, "unit": 1, "fc": 6, "addr": 0, "value": 10, "mac": "<redacted>"}
+..w.'...{"gw_id": "gw3", "nonce": "2728b39c58f0a51e", "ts": 1798273331.497709, "unit": 1, "fc": 6, "addr": 0, "value": 3, "mac": "<redacted>"}
+6.rM.n(P{"gw_id": "gw1", "nonce": "1115c67b1bd62f39", "ts": 1798273331.6979027, "unit": 1, "fc": 6, "addr": 0, "value": 6, "mac": "<redacted>"}
+..-wyI..{"gw_id": "gw2", "nonce": "f05accc588d40e7e", "ts": 1798273331.8980608, "unit": 1, "fc": 6, "addr": 0, "value": 5, "mac": "<redacted>"}
