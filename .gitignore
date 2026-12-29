@@ -1,9 +1,20 @@
-runtime/
+# Python and tooling
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
 .venv/
-*.key
+.ipynb_checkpoints/
+*.log
+
+# Secrets and runtime state: never commit
+.env
+secrets/
+runtime/
 keys.json
+*.key
+
+# Datasets and large artifacts
+data/
+models/*.joblib
 *.pcap
 *.pcapng
