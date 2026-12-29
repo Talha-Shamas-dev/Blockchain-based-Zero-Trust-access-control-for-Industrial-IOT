@@ -1,0 +1,7 @@
+validation normal rows: 114177
+share exactly 0: 0.995157
+share > 0: 0.004843
+quantile 0.99: 0.000000
+quantile 0.995: 0.000000
+quantile 0.999: 0.037924
+saved threshold: 0.0
