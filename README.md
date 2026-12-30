@@ -1093,11 +1093,11 @@ options:
 
 ## 22. Author, license and citation
 
-- **Author:** `[Your name]`, `[University and department]`, `[Year]`
-- **Supervisor:** `[Supervisor name]` (optional)
+- **Author:** `[Muhammad Talha Shamas]`, `[University Of Management and Technology Computer science Department ]`, `[2026]`
+- **Supervisor:** `[Dr Baqar Hussain]` (optional)
 - **License:** `TBD`. Add a `LICENSE` file before sharing the repository publicly.
 - **Citation:** `[Add after publication]`
-- **Acknowledgements:** `[Add acknowledgements]`
+- **Acknowledgements:** `[ALLAH]`
 
 > [!WARNING]
 > Before you show this project to an industry audience, read [section 14](#14-known-limitations) aloud and state the limits first. A claim that is not in the verified column of [section 2](#2-status-at-a-glance) should not be presented as a result.
